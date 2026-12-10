@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #07090c;
+  --bg-elevated: #0d1117;
+  --bg-card: #111820;
+  --border: #1e2a38;
+  --text: #e6edf3;
+  --text-muted: #8b9cb3;
+}
+
+html { color-scheme: dark; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+}
+.radar-bg {
+  background-image: radial-gradient(circle at 50% 0%, rgba(59,130,246,0.08), transparent 50%);
+}
+.priority-hot { color: #ef4444; border-color: #ef4444; }
+.priority-warm { color: #f59e0b; border-color: #f59e0b; }
+.priority-watch { color: #3b82f6; border-color: #3b82f6; }
+.priority-low { color: #64748b; border-color: #64748b; }
+.source-reddit { background: rgba(255,69,0,0.15); color: #ff6b35; }
+.source-x { background: rgba(231,233,234,0.1); color: #e7e9ea; }
+.source-pumpfun { background: rgba(16,185,129,0.15); color: #34d399; }
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
